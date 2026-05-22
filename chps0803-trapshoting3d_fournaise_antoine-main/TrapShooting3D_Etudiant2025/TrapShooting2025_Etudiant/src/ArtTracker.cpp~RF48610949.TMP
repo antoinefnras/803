@@ -1,0 +1,7 @@
+#include "ArtTracker.h"
+
+
+ArtTracker::ArtTracker()
+{
+
+}

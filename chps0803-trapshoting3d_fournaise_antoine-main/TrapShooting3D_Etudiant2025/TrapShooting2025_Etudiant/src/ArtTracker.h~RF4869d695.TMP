@@ -1,0 +1,10 @@
+#ifndef ARTTRACKER_H
+#define ARTTRACKER_H
+
+class ArtTracker
+{
+public:
+    ArtTracker();
+};
+
+#endif // ARTTRACKER_H

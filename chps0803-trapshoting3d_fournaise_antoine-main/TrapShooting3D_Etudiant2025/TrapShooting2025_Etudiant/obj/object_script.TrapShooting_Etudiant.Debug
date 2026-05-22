@@ -1,0 +1,11 @@
+obj/ArtTracker.o
+obj/Viewer.o
+obj/main.o
+obj/BallTarget.o
+obj/ArtTracker.o
+obj/DTrackNet.o
+obj/DTrackParse.o
+obj/DTrackParser.o
+obj/DTrackSDK.o
+obj/moc_ArtTracker.o
+obj/moc_Viewer.o

@@ -1,0 +1,27 @@
+#ifndef ARTTRACKER_H
+#define ARTTRACKER_H
+
+#include "TrackingViewer.h"
+#include "DTrackNet.h"
+
+class ArtTracker : public Tracker
+{
+    Q_OBJECT
+
+public:
+    ArtTracker(int port, QObject *parent = nullptr);
+    virtual ~ArtTracker();
+
+    void start() override;
+    void stop() override;
+    void pause(bool val) override;
+
+public slots:
+    void readData() override;
+
+private:
+    QUdpSocket *m_udpSocket;
+    int m_port;
+};
+
+#endif // ARTTRACKER_H
